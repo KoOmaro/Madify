@@ -178,6 +178,15 @@ If Madify is useful to you, a star helps other people find it.
 
 Found a problem or have an idea? [Open an issue](https://github.com/madriztra/Madify/issues/new/choose). Want to help with the code? Madify is open source at [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source) — see [how to contribute](CONTRIBUTING.md) and [how to report a security problem](SECURITY.md).
 
+## Contributors
+
+Madify is made by [madriztra](https://github.com/madriztra), with contributions from:
+
+- [PhamTriHien](https://github.com/PhamTriHien) — the page and quick translator
+- [Voinorovskii](https://github.com/Voinorovskii) — the Russian interface
+- [diarleynewshop-max](https://github.com/diarleynewshop-max) — the Brazilian Portuguese interface
+- [huynh0801](https://github.com/huynh0801) and [22130107](https://github.com/22130107) — hardening for the ad blocker and the updater
+
 ---
 
 © 2026 madriztra. Madify is open source under the [MIT license](https://github.com/madriztra/Madify-Source/blob/main/LICENSE); the source code is at [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source). This repository holds the releases, documentation, and issue tracker.

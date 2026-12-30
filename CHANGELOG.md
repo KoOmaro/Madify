@@ -1,5 +1,43 @@
 # Changelog
 
+## 1.3.0 (unreleased)
+
+**New**
+
+- **Bookmark folders inside folders**, on the bookmarks bar, on the Bookmarks page, and when importing or exporting. (#73)
+- **The star opens a menu** to rename, move, or remove the bookmark. (#90)
+- **Side panel for extensions** that come with one. (#71, #92)
+- **Spelling suggestions** in the right-click menu, from the dictionaries Windows already has. (#84)
+- **Block ads per site.** Right-click a tab to turn the blocker off for that site, or choose the sites in **Settings → Privacy**. (#78)
+- **Open anyway** for a site whose certificate is not trusted, such as your own router or server, after a warning. (#89)
+- **Tab groups**: drag a tab onto a group to add it, and right-click the group's name for its menu. (#86)
+- **Remove a suggestion** from the address bar with its X. (#74)
+- **Open a file** from the computer with `Ctrl+O`. (#75)
+- **Open image in new tab** in the right-click menu. (#102)
+- **Bring your signed-in sessions along.** Importing from Chrome, Edge, Brave, Opera, or Firefox now also moves that browser's cookies, so you stay logged in. (#44)
+- **Brazilian Portuguese** interface, contributed by [@diarleynewshop-max](https://github.com/diarleynewshop-max). (#6)
+- **Keep the toolbar at normal size** when the interface is scaled, in **Settings → Appearance**. (#87)
+- **Hide the line under the current tab**, in **Settings → Appearance**. (#101)
+- The About page links to the Madify website. (#97)
+
+**Changed**
+
+- Closing a tab no longer cancels its downloads. (#98)
+- The small video window opens at the top right and remembers where you put it and how large it was. (#61)
+- Updates are checked more strictly before they are installed, based on work by [@huynh0801](https://github.com/huynh0801) and [@22130107](https://github.com/22130107).
+
+**Fixed**
+
+- After a notification had been shown, Madify could hang while closing and then refuse to open again. (#93)
+- QR codes and YouTube videos keep their colors when **Darken websites** is on. (#86)
+- The start page background no longer flickers or lags while the window is resized. (#77, #88)
+- Madify registers itself as a browser again when that registration is missing or out of date, so that it can be chosen as the default. (#83, #105)
+- An auto-hidden taskbar can be reached while Madify is maximized. (#99)
+- The close button works on narrow tabs. (#94)
+- The address comes back when the address bar is left empty. (#81)
+- Sites on different ports of the same address keep their own logo. (#95)
+- More sites that ask you to turn off the ad blocker now work. (#103)
+
 ## 1.2.3 (2026-12-27)
 
 **New**

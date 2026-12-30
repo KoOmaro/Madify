@@ -104,6 +104,15 @@ Bookmark, riwayat, dan pengaturan tetap di komputermu, kecuali kamu menyalakan s
 
 Ada masalah atau ide? [Buat issue](https://github.com/madriztra/Madify/issues/new/choose), boleh dalam bahasa Indonesia. Mau bantu kodenya? Madify kini open source di [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source) — lihat [cara berkontribusi](CONTRIBUTING.md).
 
+## Kontributor
+
+Madify dibuat oleh [madriztra](https://github.com/madriztra), dengan kontribusi dari:
+
+- [PhamTriHien](https://github.com/PhamTriHien) — penerjemah halaman dan teks pilihan
+- [Voinorovskii](https://github.com/Voinorovskii) — antarmuka bahasa Rusia
+- [diarleynewshop-max](https://github.com/diarleynewshop-max) — antarmuka bahasa Portugis Brasil
+- [huynh0801](https://github.com/huynh0801) dan [22130107](https://github.com/22130107) — penguatan pemblokir iklan dan pembaru
+
 ---
 
 © 2026 madriztra. Madify open source di bawah [lisensi MIT](https://github.com/madriztra/Madify-Source/blob/main/LICENSE); kode sumbernya ada di [madriztra/Madify-Source](https://github.com/madriztra/Madify-Source). Repo ini berisi rilis, dokumentasi, dan pelacak issue.
