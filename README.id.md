@@ -50,7 +50,7 @@
 - Notifikasi situs di Windows, untuk situs yang kamu izinkan
 - Pintasan yang bisa diubah dan mesin pencari sendiri
 - Folder bookmark, serta impor dan ekspor bookmark
-- Bahasa Indonesia, English, Español, 中文, العربية (tampilan kanan ke kiri), Tiếng Việt, dan Русский
+- Bahasa Indonesia, English, Español, 中文, العربية (tampilan kanan ke kiri), Tiếng Việt, Русский, dan Português (Brasil)
 - Bookmark, riwayat, jendela privat, zoom, cetak, cari di halaman, dan pemulihan sesi
 
 ![Pengaturan tema Madify](images/themes.png)
