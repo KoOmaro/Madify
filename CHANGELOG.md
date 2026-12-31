@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0 (unreleased)
+## 1.3.0 (2026-12-31)
 
 **New**
 
@@ -14,8 +14,8 @@
 - **Remove a suggestion** from the address bar with its X. (#74)
 - **Open a file** from the computer with `Ctrl+O`. (#75)
 - **Open image in new tab** in the right-click menu. (#102)
-- **Bring your signed-in sessions along.** Importing from Chrome, Edge, Brave, Opera, or Firefox now also moves that browser's cookies, so you stay logged in. (#44)
-- **Brazilian Portuguese** interface, contributed by [@diarleynewshop-max](https://github.com/diarleynewshop-max). (#6)
+- **Cookie import.** Importing from Firefox, Brave, Edge, Opera, or Chrome also moves the cookies that the browser does not lock, so some sites keep you signed in. Recent versions of Chrome, and other browsers with the same protection, lock most of theirs, so you may still need to sign in again. (#44)
+- **Brazilian Portuguese** interface, contributed by [@diarleynewshop-max](https://github.com/diarleynewshop-max). ([pull request 6](https://github.com/madriztra/Madify-Source/pull/6))
 - **Keep the toolbar at normal size** when the interface is scaled, in **Settings → Appearance**. (#87)
 - **Hide the line under the current tab**, in **Settings → Appearance**. (#101)
 - The About page links to the Madify website. (#97)

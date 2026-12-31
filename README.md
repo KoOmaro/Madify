@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/madriztra/Madify/releases/latest"><img src="https://img.shields.io/github/v/release/madriztra/Madify?color=e02a55&label=version" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-ff7a2f" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/installer-4.2%20MB-ffa63a" alt="Installer size 4.2 MB">
+  <img src="https://img.shields.io/badge/installer-4.3%20MB-ffa63a" alt="Installer size 4.3 MB">
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 ## Why Madify
 
-The whole app, from tabs to settings, is native Rust, about 3.6 MB. Nearly half of that is the ad blocker lists. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
+The whole app, from tabs to settings, is native Rust, about 3.7 MB. Nearly half of that is the ad blocker lists. Web pages are rendered by Microsoft's WebView2 (Chromium), which Windows 11 already includes, so sites work the way you expect. The web engine only starts when you open a website.
 
 ## Built with
 
@@ -62,7 +62,7 @@ The whole app, from tabs to settings, is native Rust, about 3.6 MB. Nearly half 
 - **Website notifications** in Windows, for sites you allow
 - **Shortcuts you can change**, and your own search engines
 - **Bookmark folders** you can drag into order, with import from other browsers and export
-- **Seven languages:** English, Indonesia, Español, 中文, العربية (with a right-to-left layout), Tiếng Việt, Русский
+- **Eight languages:** English, Indonesia, Español, 中文, العربية (with a right-to-left layout), Tiếng Việt, Русский, Português (Brasil)
 - **Zoom for each site**, and an option to darken sites without a dark mode
 - Bookmarks, history, private windows, print, find in page, and session restore
 - Update notices inside the browser, checked against the release's SHA-256 before installing
