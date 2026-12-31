@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1 (2026-12-31)
+
+**Fixed**
+
+- Updating from 1.2.3 could stop with "Close Madify first, then try again", and Madify did not open anymore. Madify 1.2.3 can hang while closing after it has shown a notification, such as the one about a new version. The installer now ends such a leftover Madify by itself. (#107)
+
 ## 1.3.0 (2026-12-31)
 
 **New**
